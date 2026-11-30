@@ -19,6 +19,7 @@ export const GET_SEGMENT = gql`
       id
       link
       title
+      date
       content
       featuredImage {
         node {

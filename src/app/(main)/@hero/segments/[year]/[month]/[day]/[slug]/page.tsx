@@ -46,7 +46,7 @@ export default async function SegmentHero({
   return (
     <HeroHeader image={featuredImage?.node}>
       <h1 className="text-3xl md:text-4xl font-bold text-balance">{title}</h1>
-      <div className="flex @max-xl/hero-content:flex-wrap content-start gap-x-12 gap-y-2">
+      <div className="flex items-center @max-xl/hero-content:flex-wrap content-start gap-x-12 gap-y-2">
         <div className="grow">
           <div className="flex gap-x-4 text-md/snug">
             <DateTime
