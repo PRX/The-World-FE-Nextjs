@@ -556,7 +556,7 @@ export default function MainUI({
           <MainUIFooterLogoGroup heading="Major Funders">
             <CcnLogo
               className="h-18!"
-              aria-label="Carnegie Corporation of New York"
+              aria-label="Andrew Carnegie Foundation"
             />
             <LuminaLogo className="h-18!" aria-label="Lumina Foundation" />
           </MainUIFooterLogoGroup>
